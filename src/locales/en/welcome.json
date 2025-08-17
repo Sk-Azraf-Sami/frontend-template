@@ -1,0 +1,8 @@
+{
+    "title": "Welcome to Home Page",
+    "sub-title": "This is frontend template", 
+    "description": {
+        "button": "button text",
+        "credit": "This is created by Sami"
+    }
+}
